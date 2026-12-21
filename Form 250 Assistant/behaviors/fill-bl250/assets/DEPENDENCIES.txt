@@ -1,0 +1,28 @@
+Offline skill resources
+=======================
+
+Alef Regular
+Source: https://github.com/google/fonts/tree/main/ofl/alef
+License: SIL Open Font License 1.1; see Alef-OFL.txt.
+The font is included as an asset and embedded in generated PDFs.
+
+python-bidi 0.4.2
+Source: https://pypi.org/project/python-bidi/0.4.2/
+Unmodified pure-Python source files are in scripts/vendor/bidi.
+Licenses: scripts/vendor/python-bidi-COPYING.txt and
+scripts/vendor/python-bidi-COPYING.LESSER.txt.
+Used to compute visual ordering using the Unicode Bidirectional Algorithm.
+
+six 1.17.0
+Source: https://pypi.org/project/six/1.17.0/
+Unmodified scripts/vendor/six.py.
+License: scripts/vendor/six-LICENSE.txt.
+
+Preinstalled runtime dependencies, not vendored:
+pypdf 6.21.4 and reportlab 5.0.1.
+These versions were identified in the runtime repository and used locally.
+No network operations, downloads, pip installs or system-font discovery occur
+during form generation.
+
+Template: the user-supplied July 2026 BL/250 PDF. The renderer is bound to this
+exact file by SHA-256, preserves the original, and leaves page 2 unchanged.

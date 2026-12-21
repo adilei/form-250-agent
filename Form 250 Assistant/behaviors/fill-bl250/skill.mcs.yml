@@ -1,0 +1,8 @@
+mcs.metadata:
+  componentName: fill-bl250
+  description: Use when asked to fill, prepare, or demonstrate the Hebrew National Insurance BL/250 workplace injury medical referral PDF. Produces a PDF using the bundled original, Hebrew font, and offline Python renderer.
+  schemaName: cr_form250assistant.skill.fillbl250_vP9
+  bundle: cr_form250assistant.file.fillbl250zip_oUTLg
+  manifestSchemaName: cr_form250assistant.file.skillmd_nzqie
+kind: InlineAgentSkill
+skillFolderName: fill-bl250

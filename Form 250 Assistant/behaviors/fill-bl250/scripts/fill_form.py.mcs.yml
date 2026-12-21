@@ -1,0 +1,4 @@
+mcs.metadata:
+  componentName: scripts/fill_form.py
+  description: This knowledge source searches information contained in scripts/fill_form.py
+  schemaName: cr_form250assistant.file.fillformpy_RaM2S

@@ -1,0 +1,31 @@
+# Local MSAGENT registration, credentials, connection and synchronization state.
+.config/
+**/.config/
+.mcs/
+**/.mcs/
+agent.sync.yaml
+**/agent.sync.yaml
+.env
+.env.*
+!.env.example
+
+# Generated forms may contain personal or medical information.
+*.pdf
+*.PDF
+# Only the explicitly approved, unchanged blank template is public.
+!Form 250 Assistant/behaviors/fill-bl250/assets/bl250-original.pdf
+*.zip
+*.ZIP
+*.png
+*.jpg
+*.jpeg
+
+# Python environments and generated artifacts.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+.DS_Store

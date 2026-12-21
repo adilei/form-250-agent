@@ -1,0 +1,4 @@
+# Local development only; the deployed skill never installs packages.
+pypdf==6.21.4
+reportlab==5.0.1
+pypdfium2==5.13.0

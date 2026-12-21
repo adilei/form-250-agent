@@ -1,0 +1,4 @@
+mcs.metadata:
+  componentName: assets/demo-data.json
+  description: This knowledge source searches information contained in assets/demo-data.json
+  schemaName: cr_form250assistant.file.demodatajson_3azTE

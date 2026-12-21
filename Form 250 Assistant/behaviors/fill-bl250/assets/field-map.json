@@ -1,0 +1,47 @@
+{
+  "template_sha256": "8d227f8677907e2e210911c4155f283ccef688d083c68440867dd1fec85bccd5",
+  "page_size": [612, 792],
+  "required": [
+    "employer_name", "employer_withholding_number", "employer_phone",
+    "employer_street", "employer_house_number", "employer_city",
+    "medical_provider", "employment_type", "employee_last_name",
+    "employee_first_name", "employee_gender", "employee_identity",
+    "accident_date", "accident_time", "work_type", "accident_location_type",
+    "accident_address", "accident_description", "injured_body_part",
+    "declaration_date", "signer_role", "signer_name"
+  ],
+  "text": {
+    "employer_name": {"rect": [398, 586, 555, 604]},
+    "employer_withholding_number": {"rect": [236, 586, 392, 604], "direction": "L"},
+    "employer_street": {"rect": [447, 552, 554, 566]},
+    "employer_house_number": {"rect": [398, 552, 440, 566], "direction": "L"},
+    "employer_city": {"rect": [297, 552, 391, 566]},
+    "employer_postcode": {"rect": [235, 552, 291, 566], "direction": "L"},
+    "medical_provider": {"rect": [331, 522, 427, 534]},
+    "employment_type_other": {"rect": [53, 522, 69, 534]},
+    "employee_last_name": {"rect": [442, 450, 554, 478]},
+    "employee_first_name": {"rect": [333, 450, 435, 478]},
+    "work_type": {"rect": [52, 394, 185, 406]},
+    "accident_location_other": {"rect": [54, 360, 82, 372]},
+    "accident_address": {"rect": [53, 331, 554, 343]},
+    "accident_description": {"rect": [55, 282, 491, 329], "multiline": true, "leading": 18},
+    "injured_body_part": {"rect": [99, 268, 496, 279]},
+    "employee_approval_date": {"rect": [309, 247, 355, 258], "date": true, "size": 8},
+    "employer_reservations": {"rect": [62, 125, 323, 138]},
+    "declaration_date": {"rect": [466, 62, 515, 75], "date": true, "size": 8},
+    "signer_role": {"rect": [330, 62, 403, 75]},
+    "signer_name": {"rect": [203, 62, 275, 75]}
+  },
+  "characters": {
+    "employer_phone": {"centers": [62.5, 80, 97.5, 115, 132.5, 150, 167.5, 185, 202.5, 220], "baseline": 589, "pattern": "[0-9 -]{7,16}", "strip": " -"},
+    "employer_fax": {"centers": [62.5, 80, 97.5, 115, 132.5, 150, 167.5, 185, 202.5, 220], "baseline": 554, "pattern": "[0-9 -]{7,16}", "strip": " -"},
+    "employee_identity": {"centers": [70.5, 88, 105.5, 123, 140.5, 158, 175.5, 193, 210.5], "baseline": 456, "pattern": "[A-Za-z0-9]{1,9}"},
+    "accident_date": {"centers": [377, 390, 403, 416, 429, 442, 455, 468], "baseline": 389, "date": true},
+    "accident_time": {"centers": [269, 285, 302, 318], "baseline": 384, "time": true}
+  },
+  "checkboxes": {
+    "employment_type": {"employee": [220.5, 526], "volunteer": [185.8, 526], "foreign_worker": [140.3, 526], "other": [93.8, 526]},
+    "employee_gender": {"male": [297, 477], "female": [297, 461.3]},
+    "accident_location_type": {"workplace": [488.1, 364], "road_during_work": [443, 364], "road_commute": [357.4, 364], "commute_without_vehicle": [212.4, 364], "other": [111.4, 364]}
+  }
+}

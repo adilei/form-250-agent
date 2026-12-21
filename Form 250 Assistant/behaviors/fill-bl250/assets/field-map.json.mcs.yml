@@ -1,0 +1,4 @@
+mcs.metadata:
+  componentName: assets/field-map.json
+  description: This knowledge source searches information contained in assets/field-map.json
+  schemaName: cr_form250assistant.file.fieldmapjson_8cLpH
